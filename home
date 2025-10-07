@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fast AI Explainer Videos</title>
+  <script>
+    // Simple bilingual toggle
+    function toggleLang() {
+      document.body.classList.toggle('lang-es');
+    }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans bg-gray-50 text-gray-800">
+  <!-- Hero Section -->
+  <section class="text-center py-20 px-6 bg-white shadow-sm">
+    <div class="max-w-3xl mx-auto">
+      <h1 class="text-4xl font-bold mb-4">
+        <span class="lang-en inline">Explain Anything. In Minutes, Not Weeks.</span>
+        <span class="lang-es hidden">Explica Cualquier Cosa. En Minutos, No en Semanas.</span>
+      </h1>
+
+      <p class="text-lg mb-8 text-gray-600">
+        <span class="lang-en inline">Transform your message into a professional AI-avatar video — fast, clear, and ready to share.</span>
+        <span class="lang-es hidden">Convierte tu mensaje en un video profesional con avatar de IA — rápido, claro y listo para compartir.</span>
+      </p>
+
+      <button onclick="toggleLang()" class="text-sm underline mb-6 text-gray-500 hover:text-gray-700">
+        🌐 <span class="lang-en inline">Ver en Español</span>
+        <span class="lang-es hidden">View in English</span>
+      </button>
+
+      <div>
+        <a href="#start"
+          class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-full text-lg font-semibold shadow-md transition">
+          <span class="lang-en inline">→ Get Your Video Fast</span>
+          <span class="lang-es hidden">→ Obtén tu Video Rápido</span>
+        </a>
+      </div>
+
+      <div class="mt-10">
+        <img src="https://via.placeholder.com/800x400?text=AI+Avatar+Explainer+Video"
+             alt="AI avatar presenting video" class="rounded-2xl mx-auto shadow-lg" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="max-w-5xl mx-auto py-16 px-6 grid md:grid-cols-3 gap-10 text-center">
+    <div>
+      <h3 class="text-xl font-semibold mb-3">⚡ 
+        <span class="lang-en inline">Production Speed</span>
+        <span class="lang-es hidden">Velocidad de Producción</span>
+      </h3>
+      <p class="text-gray-600">
+        <span class="lang-en inline">Get your explainer video delivered in 24–48 hours. No filming, no delays — just results.</span>
+        <span class="lang-es hidden">Recibe tu video explicativo en 24–48 horas. Sin grabaciones, sin demoras — solo resultados.</span>
+      </p>
+    </div>
+
+    <div>
+      <h3 class="text-xl font-semibold mb-3">🧠 
+        <span class="lang-en inline">Simplicity</span>
+        <span class="lang-es hidden">Simplicidad</span>
+      </h3>
+      <p class="text-gray-600">
+        <span class="lang-en inline">Send your flyer, text, or idea — we handle everything: script, design, and AI avatar delivery.</span>
+        <span class="lang-es hidden">Envíanos tu folleto, texto o idea — nosotros nos encargamos de todo: guion, diseño y avatar de IA.</span>
+      </p>
+    </div>
+
+    <div>
+      <h3 class="text-xl font-semibold mb-3">💬 
+        <span class="lang-en inline">Clarity & Impact</span>
+        <span class="lang-es hidden">Claridad e Impacto</span>
+      </h3>
+      <p class="text-gray-600">
+        <span class="lang-en inline">Deliver your message with a natural AI presenter that speaks clearly and engages your audience.</span>
+        <span class="lang-es hidden">Comunica tu mensaje con un presentador de IA natural que habla con claridad y capta la atención.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA Footer -->
+  <section id="start" class="text-center py-16 bg-blue-600 text-white">
+    <h2 class="text-3xl font-bold mb-6">
+      <span class="lang-en inline">Ready to communicate faster?</span>
+      <span class="lang-es hidden">¿Listo para comunicarte más rápido?</span>
+    </h2>
+    <a href="#contact"
+      class="bg-white text-blue-700 hover:bg-gray-100 px-8 py-3 rounded-full text-lg font-semibold transition">
+      🎥 <span class="lang-en inline">Start Now</span>
+      <span class="lang-es hidden">Comienza Ahora</span>
+    </a>
+    <p class="mt-8 text-sm opacity-80">
+      <span class="lang-en inline">Created using advanced AI video technology (powered by Synthesia.io)</span>
+      <span class="lang-es hidden">Creado con tecnología avanzada de video IA (basado en Synthesia.io)</span>
+    </p>
+  </section>
+
+  <style>
+    body.lang-es .lang-en { display: none; }
+    body.lang-es .lang-es { display: inline; }
+  </style>
+</body>
+</html>
